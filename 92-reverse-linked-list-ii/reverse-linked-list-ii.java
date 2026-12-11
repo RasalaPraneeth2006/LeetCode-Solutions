@@ -14,33 +14,32 @@ class Solution {
             return head;
         }
 
-        List<Integer> subList = new ArrayList<>();
-        ListNode curr = head;
-        int pos = 1;
+        ListNode before = null;
+        ListNode current = head;
 
-        while (curr != null && pos <= right) {
-            if (pos >= left) {
-                subList.add(curr.val);
-            }
-            curr = curr.next;
-            pos++;
+        for (int i = 1; i < left; i++) {
+            before = current;
+            current = current.next;
         }
 
-        Collections.reverse(subList);
+        ListNode subhead = current;
+        ListNode prev = null;
 
-        curr = head;
-        pos = 1;
-        int idx = 0;
-
-        while (curr != null && pos <= right) {
-            if (pos >= left) {
-                curr.val = subList.get(idx++);
-            }
-            curr = curr.next;
-            pos++;
+        int nodesToReverse = right - left + 1;
+        for (int i = 0; i < nodesToReverse; i++) {
+            ListNode next = current.next;
+            current.next = prev;
+            prev = current;
+            current = next;
         }
 
+        if (before != null) {
+            before.next = prev;
+        } else {
+            head = prev;
+        }
+
+        subhead.next = current;
         return head;
-    
     }
 }
