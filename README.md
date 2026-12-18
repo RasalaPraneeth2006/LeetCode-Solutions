@@ -23,4 +23,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/RasalaPraneeth2006/LeetCode-Solutions/tree/master/1448-count-good-nodes-in-binary-tree) |
+## Array
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/RasalaPraneeth2006/LeetCode-Solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Dynamic Programming
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/RasalaPraneeth2006/LeetCode-Solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Prefix Sum
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/RasalaPraneeth2006/LeetCode-Solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/RasalaPraneeth2006/LeetCode-Solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
