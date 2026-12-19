@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/RasalaPraneeth2006/LeetCode-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/RasalaPraneeth2006/LeetCode-Solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Dynamic Programming
 |  |
@@ -39,4 +40,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/RasalaPraneeth2006/LeetCode-Solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Two Pointers
+|  |
+| ------- |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/RasalaPraneeth2006/LeetCode-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+## String
+|  |
+| ------- |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/RasalaPraneeth2006/LeetCode-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 <!---LeetCode Topics End-->
