@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0129-sum-root-to-leaf-numbers](https://github.com/RasalaPraneeth2006/LeetCode-Solutions/tree/master/0129-sum-root-to-leaf-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/RasalaPraneeth2006/LeetCode-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [0872-leaf-similar-trees](https://github.com/RasalaPraneeth2006/LeetCode-Solutions/tree/master/0872-leaf-similar-trees) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/RasalaPraneeth2006/LeetCode-Solutions/tree/master/1448-count-good-nodes-in-binary-tree) |
 ## Binary Tree
@@ -22,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/RasalaPraneeth2006/LeetCode-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/RasalaPraneeth2006/LeetCode-Solutions/tree/master/1448-count-good-nodes-in-binary-tree) |
 ## Array
 |  |
@@ -83,8 +85,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/RasalaPraneeth2006/LeetCode-Solutions/tree/master/0319-bulb-switcher) |
+| [0672-bulb-switcher-ii](https://github.com/RasalaPraneeth2006/LeetCode-Solutions/tree/master/0672-bulb-switcher-ii) |
 ## Brainteaser
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/RasalaPraneeth2006/LeetCode-Solutions/tree/master/0319-bulb-switcher) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/RasalaPraneeth2006/LeetCode-Solutions/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
