@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0082-remove-duplicates-from-sorted-list-ii](https://github.com/RasalaPraneeth2006/LeetCode-Solutions/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/RasalaPraneeth2006/LeetCode-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## String
 |  |
@@ -106,4 +107,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/RasalaPraneeth2006/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/RasalaPraneeth2006/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
+## Linked List
+|  |
+| ------- |
+| [0082-remove-duplicates-from-sorted-list-ii](https://github.com/RasalaPraneeth2006/LeetCode-Solutions/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 <!---LeetCode Topics End-->
